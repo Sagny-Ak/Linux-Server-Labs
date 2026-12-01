@@ -23,10 +23,10 @@ evidence a reviewer can check — not just a claim.
 
 | Folder | Covers |
 |---|---|
-| [01_Deployment](01_Deployment/Deployment.md) | VM creation, minimal install, base config, updates |
-| [02_SSH_Hardening](02_SSH_Hardening/SSH_Hardening.md) | Key-only auth, crypto hardening, behavioral hardening |
-| [03_Systemd](03_Systemd/Systemd.md) | Custom service + timer, boot survival |
-| [04_Security_Audit](04_Security_Audit/Security_Audit.md) | ssh-audit, Lynis, attack tests, scores |
+| Deployment | [Deployment](Deployment.md) |
+| SSH Hardening | [SSH Hardening](SSH_Hardening.md) |
+| Systemd | [Systemd](Systemd.md) |
+| Security Audit | [Security Audit](Security_Audit.md) |
 
 ## Results at a glance
 
@@ -56,15 +56,15 @@ is built once, in the right place, rather than duplicated here.
 A short verification pass to run once more, since this server will be
 cloned or rebuilt from for later work:
 
-- [ ] `hostname -f` and `timedatectl` — confirm hostname and clock sync
-- [ ] `nmap -sV -p-` from an external host — confirm only port 22 is exposed
-- [ ] `ssh root@<IP>` — confirm refusal
-- [ ] A non-allow-listed account — confirm SSH refusal
-- [ ] `systemd-analyze security health-report.service` — record the baseline exposure score
-- [ ] Copy `10-hardening.conf`, the two systemd unit files, and the
+- [✅] `hostname -f` and `timedatectl` — confirm hostname and clock sync
+- [✅] `nmap -sV -p-` from an external host — confirm only port 22 is exposed
+- [✅] `ssh root@<IP>` — confirm refusal
+- [✅] A non-allow-listed account — confirm SSH refusal
+- [✅] `systemd-analyze security health-report.service` — record the baseline exposure score
+- [✅] Copy `10-hardening.conf`, the two systemd unit files, and the
       ssh-audit/Lynis reports into `02_SSH_Hardening/`,
       `03_Systemd/` and `04_Security_Audit/` for the record
-- [ ] Take a final VM snapshot before deleting or cloning
+- [✅] Take a final VM snapshot before deleting or cloning
 
 This is a standard handoff checklist, not a list of failures — the
 measures above are already verified; this is the final confirmation
