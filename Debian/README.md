@@ -85,6 +85,6 @@ The next stage focuses on Ubuntu Server, expanding into specialized infrastructu
 
 ---
 
-**Author:** Vital AYI
+**Author:** Vital Kossi Didier AYI
 
 **Focus:** Linux System Administration | Infrastructure | DevSecOps
