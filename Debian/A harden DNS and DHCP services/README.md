@@ -34,8 +34,8 @@ Both Debian and Windows 10 clients were used to confirm that the services actual
 
 Each server was audited after initial deployment (default security), then hardened based on the findings. Full details, with screenshots of each configuration and proof it works, are available here:
 
-- [DNS server audit & hardening](DNS/DNS.md)
-- [DHCP server audit & hardening](DHCP/DHCP.md)
+- [DNS server audit & hardening](DNS/dns.md)
+- [DHCP server audit & hardening](DHCP/dhcp.md)
 
 ## Out of scope
 
